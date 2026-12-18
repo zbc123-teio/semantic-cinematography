@@ -1,0 +1,6 @@
+interface:
+  display_name: "Semantic Cinematography"
+  short_description: "将叙事语义转译为可解释的分镜、光影、焦距与提示词参数"
+  default_prompt: "使用 $semantic-cinematography 分析这个场景的字面事实、暗含意义、人物状态和场外压力，然后输出主镜头方案、备选方案、理由与 prompt_ready。"
+policy:
+  allow_implicit_invocation: true

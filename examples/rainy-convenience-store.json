@@ -1,0 +1,107 @@
+{
+  "scene_id": "rainy-convenience-store",
+  "reading": {
+    "literal_facts": [
+      "雨夜，便利店外有一名女性",
+      "她攥着一封未寄出的辞职信",
+      "她看见前同事从玻璃后走过，但没有敲门"
+    ],
+    "implied_subtext": [
+      {
+        "claim": "她想告别或求证，但正在保护自己免于直接拒绝",
+        "evidence": "她带着未寄出的信并选择隔着玻璃观察，却不敲门",
+        "confidence": "medium"
+      }
+    ],
+    "uncertainties": ["前同事是否看见她", "辞职是因为前同事、工作制度还是其他原因"]
+  },
+  "character_state": [
+    {
+      "character": "她",
+      "objective": "确认是否还有必要告别或说出辞职",
+      "obstacle": "害怕当面回应，也不知道对方是否愿意停下",
+      "public_action": "站在雨中攥信，隔着玻璃看人经过",
+      "inner_impulse": "靠近又退缩",
+      "emotion_intensity": "medium",
+      "baseline_trait": "克制、谨慎（由动作推断）",
+      "relationship_power": "她在玻璃外，前同事在明亮的店内，空间位置暂时偏向对方",
+      "reveal_hide": {"reveal": ["仍在意这段关系"], "hide": ["辞职决定和脆弱感"]},
+      "confidence": "medium"
+    }
+  ],
+  "environment": {
+    "place": "便利店外，隔着有雨痕的玻璃",
+    "time": "夜晚",
+    "weather": "下雨",
+    "motivated_sources": ["店内冷色荧光灯", "街道暖色路灯"],
+    "offscreen_forces": ["雨声", "便利店自动门和冷柜的环境声", "可能存在的下班时间压力"],
+    "information_order": "先让观众读到信纸，再让前同事进入焦点，保留对方是否看见她的不确定性"
+  },
+  "shot_intent": "把想告别与不敢靠近的矛盾放在同一层玻璃里，让观众比人物更早意识到她仍在等待回应。",
+  "confidence": "high",
+  "shots": [
+    {
+      "shot_id": "1A",
+      "duration_or_beat": "5–7秒，静止观察",
+      "purpose": "建立雨夜隔离感，同时展示她仍握着未寄出的决定",
+      "subject": "她的三分之二侧脸、手中的信、玻璃反射",
+      "action": "她看向店内，手指收紧信纸但不敲玻璃",
+      "framing": "中近景 MCU",
+      "composition": "从店内隔着雨痕玻璃拍摄，人物偏左，右侧留给前同事经过的负空间，反射覆盖半张脸",
+      "camera_position": "店内玻璃后，略低于视线",
+      "angle": "平视，轻微三分之二侧面",
+      "lens_mm_full_frame": 40,
+      "focus_depth": "中浅景深，信纸和脸都可读，背景店内略软",
+      "focus_transition": "先锁信纸，再在前同事经过时 rack focus 到玻璃后的身影",
+      "movement": "静止，人物的微小动作承担节奏",
+      "lighting": {"key": "店内冷青荧光从侧后方打出轮廓", "fill": "雨夜环境光低填充", "rim_or_background": "街道暖橙路灯在玻璃反射上形成断裂高光", "contrast": "中高反差，脸的一半被反射和阴影切开"},
+      "color": "冷青店内光与暖橙街灯对置",
+      "sound": "近处雨声和冷柜低鸣，前同事脚步先从画外传来",
+      "transition": "切到她没有敲门的手，或让脚步声带入下一镜",
+      "rationale": "40mm 保留人物与玻璃空间，负空间给前同事留下不可达的位置，rack focus 把观众注意力从她的决定转向错过的机会",
+      "confidence": "high"
+    },
+    {
+      "shot_id": "1B",
+      "duration_or_beat": "备选，3–4秒",
+      "purpose": "把个人犹豫升级为被城市吞没的孤立",
+      "subject": "便利店、雨幕中的她和玻璃后的移动人影",
+      "action": "她几乎不动，店内人影完成经过",
+      "framing": "远景 WS",
+      "composition": "人物被黑色门框切在画面边缘，店内暖光成为无法进入的矩形",
+      "camera_position": "街对面固定机位",
+      "angle": "平视",
+      "lens_mm_full_frame": 24,
+      "focus_depth": "深焦，让店面、人物和经过的人影同时可读",
+      "focus_transition": "无",
+      "movement": "静止",
+      "lighting": {"key": "街灯和雨面反光", "fill": "环境散射光", "rim_or_background": "便利店暖光作为背景块", "contrast": "中等反差，人物被背景亮度反衬"},
+      "color": "大面积冷灰蓝，店内暖黄作为诱惑性孤岛",
+      "sound": "雨声压住她可能说出口的话",
+      "transition": "适合作为段落结尾的 pull-out 前置镜头",
+      "rationale": "24mm 让环境主导，牺牲亲密度换取社会性孤立",
+      "confidence": "medium"
+    }
+  ],
+  "blocking": [
+    "她站在玻璃外，不主动进入店内",
+    "前同事从画面右侧深层经过，不确定是否看见她",
+    "她的手留在前景，信纸成为可见但未完成的动作"
+  ],
+  "avoid": [
+    "不要用正面平光把玻璃和反射洗掉",
+    "不要直接给前同事清晰正脸，否则会过早回答他是否看见她",
+    "不要用夸张手持替代克制的内在冲突"
+  ],
+  "alternatives": [
+    {
+      "name": "更主观的监视感",
+      "change": "改为100mm，从店内货架后压缩拍摄她和前同事",
+      "effect": "更像她在观察也像被观察，亲密度下降，秘密感上升",
+      "assumption": "场景允许从店内远距离架机"
+    }
+  ],
+  "assumptions": ["她和前同事之间存在未解决的关系", "玻璃足够产生可见反射"],
+  "open_questions": ["前同事是否知道她要辞职", "下一镜头需要揭示还是继续保留信息差"],
+  "prompt_ready": "雨夜便利店外的中近景电影镜头，从店内隔着布满雨痕的玻璃拍一名女性的三分之二侧脸和她攥紧的未寄出辞职信。她偏在左侧，右侧负空间中，前同事的模糊身影在暖色店光后经过。40mm全画幅等效，先对焦信纸，再rack focus到玻璃后的身影，中浅景深，冷青荧光与暖橙街灯交叉，反射切开她半张脸，静止机位，雨声和脚步声制造克制的错过感。不要给前同事清晰正脸，不要过度手持。"
+}
